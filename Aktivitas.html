@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Aktivitas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="img/png" href="../img/waktu.jpg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f6fb;
+}
+
+/* ===== LAYOUT ===== */
+.layout{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+    width:240px;
+    background:#000;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    padding:20px;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:30px;
+}
+
+.menu{
+    list-style:none;
+    flex:1;
+}
+
+.menu li{
+    padding:12px 15px;
+    margin-bottom:8px;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.menu li:hover{
+    background:#1a1a1a;
+}
+
+.menu li.active{
+    background:#2563eb;
+}
+
+.logout{
+    background:#2563eb;
+    padding:12px;
+    border-radius:12px;
+    text-align:center;
+    cursor:pointer;
+}
+
+/* ===== MAIN ===== */
+.main{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+/* ===== TOPBAR ===== */
+.topbar{
+    height:70px;
+    background:#2563eb;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 30px;
+    color:#fff;
+}
+
+.search{
+    background:#fff;
+    padding:8px 15px;
+    border-radius:20px;
+    width:250px;
+    color:#000;
+}
+
+.profile{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+/* ===== CONTENT ===== */
+.content{
+    padding:30px;
+}
+
+.card{
+    background:#fff;
+    border-radius:16px;
+    padding:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* ===== TABLE ===== */
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+}
+
+thead{
+    background:#f4f6fb;
+}
+
+th, td{
+    padding:12px;
+    border-bottom:1px solid #eee;
+    text-align:left;
+}
+
+th{
+    color:#555;
+}
+
+tbody tr:hover{
+    background:#f9f9f9;
+}
+</style>
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">LOGO</div>
+
+        <ul class="menu">
+    <li onclick="location.href='dashboard.html'">
+        <i class="fa fa-home"></i> Dashboard
+    </li>
+
+    <li onclick="location.href='biodata.html'">
+        <i class="fa fa-user"></i> Biodata
+    </li>
+
+    <li  onclick="location.href='perpustakaan.html'">
+        <i class="fa fa-folder"></i> Kreasi
+    </li>
+
+    <li class="active" onclick="location.href='aktivitas.html'">
+        <i class="fa fa-clock"></i> Aktivitas
+    </li>
+
+    <li>
+        <i class="fa fa-wallet"></i> Coming Soon
+    </li>
+</ul>
+
+        <div class="logout" onclick="location.href='login.html'" >
+            <i class="fa fa-sign-out"></i> Logout
+        </div>
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+            <div class="search"> Search</div>
+
+            <div class="profile">
+                <span>NoblesseX</span>
+                <i class="fa fa-user-circle fa-2x"></i>
+            </div>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="content">
+            <h2 style="margin-bottom:20px;">Log Aktivitas Admin</h2>
+
+            <div class="card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Waktu</th>
+                            <th>Admin</th>
+                            <th>Aksi</th>
+                            <th>Target</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1 Januari 2025 • 07:30</td>
+                            <td>NoblesseX</td>
+                            <td>Login Admin</td>
+                            <td>User: NoblesseX</td>
+                        </tr>
+                        <tr>
+                            <td>1 Januari 2026 • 07:30</td>
+                            <td>NoblesseX</td>
+                            <td>Menarik uang tunai <strong>Rp 1.000.000</strong></td>
+                            <td>User: NoblesseX</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

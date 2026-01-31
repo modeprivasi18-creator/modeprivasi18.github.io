@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Kreasi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="img/png" href="../img/folde.jpg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f6fb;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+    width:240px;
+    background:#000;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    padding:20px;
+
+    position:fixed;
+    top:0;
+    left:0;
+    height:100vh;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:30px;
+}
+
+.menu{
+    list-style:none;
+    flex:1;
+}
+
+.menu li{
+    padding:12px 15px;
+    margin-bottom:8px;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.menu li:hover{
+    background:#1a1a1a;
+}
+
+.menu li.active{
+    background:#2563eb;
+}
+
+.logout{
+    background:#2563eb;
+    padding:12px;
+    border-radius:12px;
+    text-align:center;
+    cursor:pointer;
+}
+
+/* ===== MAIN ===== */
+.main{
+    margin-left:240px;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+/* ===== TOPBAR ===== */
+.topbar{
+    height:70px;
+    background:#2563eb;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 30px;
+    color:#fff;
+
+    position:fixed;
+    top:0;
+    left:240px;
+    right:0;
+    z-index:10;
+}
+
+.search{
+    background:#fff;
+    padding:8px 15px;
+    border-radius:20px;
+    width:250px;
+    color:#000;
+}
+
+/* ===== CONTENT (SCROLL AREA) ===== */
+.content{
+    margin-top:70px;
+    padding:30px;
+    overflow-y:auto;
+    height:calc(100vh - 70px);
+}
+
+/* ===== GRID ===== */
+.section{
+    margin-bottom:30px;
+}
+
+.section h3{
+    margin-bottom:15px;
+}
+
+.cerita-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+    gap:20px;
+}
+
+.cerita-card{
+    background:#fff;
+    border-radius:14px;
+    padding:12px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+    transition:transform 0.2s;
+    display:flex;
+    flex-direction:column;
+}
+
+.cerita-card:hover{
+    transform:translateY(-5px);
+}
+
+.cerita-card img{
+    width:100%;
+    height:120px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.cerita-card h5{
+    margin:10px 0 5px;
+    font-size:14px;
+}
+
+.cerita-card p{
+    font-size:12px;
+    color:#555;
+}
+
+.cerita-card a{
+    margin-top:auto;
+    text-align:center;
+    text-decoration:none;
+    background:#2563eb;
+    color:#fff;
+    padding:8px;
+    border-radius:8px;
+    font-size:13px;
+}
+</style>
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+    <div class="logo">LOGO</div>
+
+    <ul class="menu">
+        <li onclick="location.href='dashboard.html'">
+            <i class="fa fa-home"></i> Dashboard
+        </li>
+        <li onclick="location.href='biodata.html'">
+            <i class="fa fa-user"></i> Biodata
+        </li>
+        <li class="active">
+            <i class="fa fa-folder"></i> Kreasi
+        </li>
+        <li onclick="location.href='aktivitas.html'">
+            <i class="fa fa-clock"></i> Aktivitas
+        </li>
+        <li>
+            <i class="fa fa-wallet"></i> Coming Soon
+        </li>
+    </ul>
+
+    <div class="logout" onclick="location.href='login.html'" >
+            <i class="fa fa-sign-out"></i> Logout
+        </div>
+</aside>
+
+<!-- MAIN -->
+<div class="main">
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+        <div class="search"> Search</div>
+        <div>
+            <i class="fa fa-user-circle fa-2x"></i>
+        </div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+    <h2 style="margin-bottom:25px;">📚 Zona Kreasi</h2>
+
+    <div class="cerita-grid">
+
+        <!-- TOKO ONLINE -->
+        <div class="cerita-card">
+            <img src="../img/mytoko.png">
+            <h5>Website Admin Toko</h5>
+            <p>Tokoonline • Admin Panel</p>
+            <a href="/pkl/Tokoonline/adminpanel/login.php">Mulai</a>
+        </div>
+
+        <div class="cerita-card">
+            <img src="../img/mytoko.png">
+            <h5>Website User Toko</h5>
+            <p>Tokoonline • User</p>
+            <a href="/pkl/Tokoonline/index.php">Mulai</a>
+        </div>
+        <!--Valentine-->
+         <div class="cerita-card">
+            <img src="../img/mytoko.png">
+            <h5>Valentine</h5>
+            <p>14 Febuari 2026</p>
+            <a href="/pkl/Valentine/index.php">Mulai</a>
+        </div>
+
+         <div class="cerita-card">
+            <img src="../img/mytoko.png">
+            <h5>Website User Toko</h5>
+            <p>Tokoonline • User</p>
+            <a href="/pkl/Tokoonline/index.php">Mulai</a>
+        </div>
+
+        <!-- PORTFOLIO -->
+        <div class="cerita-card">
+            <img src="../img/mytoko.png">
+            <h5>Portfolio</h5>
+            <p>Dalam uji coba • 20%</p>
+            <a href="/pkl/Portofolioo/index.html">Mulai</a>
+        </div>
+
+        <!-- PHOTOBOX -->
+        <div class="cerita-card">
+            <img src="../img/mytoko.png">
+            <h5>Photobox</h5>
+            <p>Dalam uji coba • 20%</p>
+            <a href="/pkl/Photobox/index.html">Mulai</a>
+        </div>
+
+        <!-- PENDAFTARAN -->
+        <div class="cerita-card">
+            <img src="../img/image.png">
+            <h5>Pendaftaran Siswa</h5>
+            <p>Form Online</p>
+            <a href="/pkl/Pendaftaraansiswa/index.php">Mulai</a>
+        </div>
+
+    </div>
+
+</div>
+
+
+</body>
+</html>

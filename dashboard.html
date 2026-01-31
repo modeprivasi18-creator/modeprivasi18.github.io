@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="img/png" href="../img/home.jpg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f6fb;
+}
+
+/* ===== LAYOUT ===== */
+.layout{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+    width:240px;
+    background:#000;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    padding:20px;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:30px;
+}
+
+.menu{
+    list-style:none;
+    flex:1;
+}
+
+.menu li{
+    padding:12px 15px;
+    margin-bottom:8px;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.menu li:hover{
+    background:#1a1a1a;
+}
+
+.menu li.active{
+    background:#2563eb;
+}
+
+.logout{
+    background:#2563eb;
+    padding:12px;
+    border-radius:12px;
+    text-align:center;
+    cursor:pointer;
+}
+
+/* ===== MAIN ===== */
+.main{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+/* ===== TOPBAR ===== */
+.topbar{
+    height:70px;
+    background:#2563eb;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 30px;
+    color:#fff;
+}
+
+.search{
+    background:#fff;
+    padding:8px 15px;
+    border-radius:20px;
+    width:250px;
+    color:#000;
+}
+
+.profile{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+/* ===== CONTENT ===== */
+.content{
+    padding:30px;
+}
+
+/* ===== CARD WRAPPER ===== */
+.card{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* ===== DASHBOARD CARDS ===== */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(200px,1fr));
+    gap:20px;
+}
+
+.stat{
+    background:#f9fafb;
+    border-radius:14px;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+.stat span{
+    font-size:13px;
+    color:#666;
+}
+
+.stat h2{
+    font-size:26px;
+    color:#2563eb;
+}
+
+/* ===== SECTION ===== */
+.section{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:20px;
+}
+
+.box{
+    background:#f9fafb;
+    border-radius:14px;
+    padding:20px;
+}
+
+.box h4{
+    margin-bottom:10px;
+}
+</style>
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">LOGO</div>
+
+        <ul class="menu">
+            <li class="active" onclick="location.href='dashboard.html'">
+                <i class="fa fa-home"></i> Dashboard
+            </li>
+            <li onclick="location.href='biodata.html'">
+                <i class="fa fa-user"></i> Biodata
+            </li>
+            <li onclick="location.href='perpustakaan.html'">
+                <i class="fa fa-folder"></i> Kreasi
+            </li>
+            <li onclick="location.href='aktivitas.html'">
+                <i class="fa fa-clock"></i> Aktivitas
+            </li>
+            <li>
+                <i class="fa fa-wallet"></i> Coming Soon
+            </li>
+        </ul>
+
+        <div class="logout" onclick="location.href='login.html'">
+            <i class="fa fa-sign-out"></i> Logout
+        </div>
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+            <div class="search">Search</div>
+            <div class="profile">
+                <span>NoblesseX</span>
+                <i class="fa fa-user-circle fa-2x"></i>
+            </div>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="content">
+
+            <div class="card">
+
+                <div class="cards">
+                    <div class="stat">
+                        <span>Customer</span>
+                        <h2>36,159</h2>
+                    </div>
+                    <div class="stat">
+                        <span>Orders</span>
+                        <h2>3,159</h2>
+                    </div>
+                    <div class="stat">
+                        <span>Earning</span>
+                        <h2>$6,159</h2>
+                    </div>
+                    <div class="stat">
+                        <span>Status</span>
+                        <h2>Active</h2>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="box">
+                        <h4>Analytics</h4>
+                        <p>(Grafik / chart)</p>
+                    </div>
+                    <div class="box">
+                        <h4>Top Product Sale</h4>
+                        <p>95K</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

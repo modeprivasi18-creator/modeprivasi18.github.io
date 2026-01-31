@@ -1,0 +1,156 @@
+/* rest */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* background  */
+body {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* login  */
+.login-card {
+    width: 380px;
+    padding: 30px;
+    color: #fff;
+    border-radius: 16px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+}
+
+/* title */
+.login-card h2 {
+    font-weight: 600;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.login-card p {
+    opacity: 0.85;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* input grup */
+.input-groupp {
+    width: 100%;
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.input-groupp input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    border-radius: 10px;
+    padding: 12px 40px 12px 15px;
+}
+
+.input-groupp i {
+    top: 50%;
+    right: 14px;
+    color: #555;
+    position: absolute;
+    transform: translateY(-50%);
+}
+
+/* tombol button */
+.login {
+    width: 100%;
+    border: none;
+    padding: 12px;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+.login:hover {
+    opacity: 0.9;
+}
+
+/* link garis bawah hilang */
+a {
+    text-decoration: none;
+}
+
+/* signup / buat akun baru  */
+.signup-text {
+    font-size: 14px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.signup-text a {
+    font-weight: 500;
+    color: #ffd6e8;
+}
+
+/* footer */
+.footer {
+    opacity: 0.7;
+    font-size: 12px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.Daftar {
+    width: 320px;
+    border: none;
+    height: 35px;
+    color: #ffff;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+
+.sig {
+    width: 100%;
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.sig input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    border-radius: 10px;
+    padding: 12px 40px 12px 15px;
+}
+
+.sig i {
+    top: 50%;
+    right: 14px;
+    color: #555;
+    position: absolute;
+    transform: translateY(-50%);
+}
+
+.signup-card {
+    width: 380px;
+    padding: 30px;
+    color: #fff;
+    text-align: center;
+    border-radius: 16px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+    
+}
